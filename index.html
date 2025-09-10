@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سایت شخصی من</title>
+<style>
+  /* تنظیمات پایه */
+  body {
+    margin: 0;
+    font-family: "Vazir", sans-serif;
+    background: #e0f0f8; /* آبی مه‌آلود */
+    color: #1a1a1a;
+    line-height: 1.6;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* هدر */
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+    z-index: 1000;
+  }
+
+  header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header nav a {
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+
+  header nav a:hover {
+    color: #1a73e8;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    animation: fadeIn 1.5s ease-in;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    color: #1a73e8;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    max-width: 600px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+
+  /* بخش‌ها */
+  section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+    animation: fadeInUp 1s ease-in;
+  }
+
+  section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1a73e8;
+    margin-bottom: 40px;
+  }
+
+  /* درباره من */
+  #about p {
+    text-align: justify;
+  }
+
+  /* مهارت‌ها */
+  .skills .skill {
+    margin-bottom: 25px;
+  }
+
+  .skills .skill span {
+    font-weight: 600;
+  }
+
+  .progress {
+    height: 20px;
+    background: #cce0f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 5px;
+  }
+
+  .progress div {
+    height: 100%;
+    background: #1a73e8;
+    text-align: right;
+    padding-right: 5px;
+    color: #fff;
+    line-height: 20px;
+  }
+
+  /* پروژه‌ها */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .project {
+    background: #ffffffcc;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  /* تماس با من */
+  .contact {
+    text-align: center;
+  }
+
+  .contact a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 25px;
+    background: #1a73e8;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: background 0.3s;
+  }
+
+  .contact a:hover {
+    background: #155ab6;
+  }
+
+  /* فوتر */
+  footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #1a73e8;
+    color: #fff;
+    margin-top: 50px;
+    border-radius: 10px 10px 0 0;
+  }
+
+  /* فضای بالا برای هدر */
+  body > .hero, section {
+    padding-top: 120px;
+  }
+
+  @media(max-width: 600px){
+    header nav {
+      flex-direction: column;
+    }
+    header nav a {
+      margin: 10px 0;
+    }
+  }
+
+  /* انیمیشن‌ها */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- هدر -->
+  <header>
+    <nav>
+      <div class="logo">👤 من</div>
+      <div>
+        <a href="#about">درباره من</a>
+        <a href="#skills">مهارت‌ها</a>
+        <a href="#projects">پروژه‌ها</a>
+        <a href="#contact">تماس</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>نام شما</h1>
+  <p>سلام،من سپیده غضنفری هستم. در این سایت می‌توانید با من، مهارت‌ها و پروژه‌هایم آشنا شوید </p>
+  </section>
+
+  <!-- درباره من -->
+  <section id="about">
+    <h2>درباره من</h2>
+    <p>من دانشجوی مهندسی کامپیوتر هستم با سابقه یکساله در زمینه مشاوره درسی و کنکور،علاقه مند به حوزه طراحی وب ،برنامه نویسی،هوش مصنوعی و یادگیری تکنولوژی های جدید .در کنار فعالیت های دانشگاهی به عنوان مشاور تلاش دارم با تجربه ی شخصی و علمی ام راهنمایی قابل اعتماد برای دانش آموزانی باشم که در مسیر موفقیت قدم بر می دارند </p>
+   </section>
+
+  <!-- مهارت‌ها -->
+  <section id="skills" class="skills">
+    <h2>مهارت‌ها</h2>
+    <div class="skill">
+      <span>HTML</span>
+      <div class="progress"><div style="width: 60%;">60%</div></div>
+    </div>
+    <div class="skill">
+      <span>CSS</span>
+      <div class="progress"><div style="width: 55%;">55%</div></div>
+    </div>
+    <div class="skill">
+      <span>C++</span>
+      <div class="progress"><div style="width: 70%;">70%</div></div>
+    </div>
+    <div class="skill">
+      <span>C#</span>
+      <div class="progress"><div style="width: 75%;">75%</div></div>
+    </div>
+    <div class="skill">
+  <span>Excel</span>
+  <div class="progress"><div style="width: 80%;">80%</div></div>
+</div>
+<div class="skill">
+  <span>Word</span>
+  <div class="progress"><div style="width: 90%;">90%</div></div>
+</div>
+
+
+  </section>
+
+  <!-- پروژه‌ها -->
+  <section id="projects">
+    <h2>پروژه‌ها</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>پروژه ۱</h3>
+        <p>نرم افزار مدیریت نوبت دهی مطب</p>
+      </div>
+      <div class="project">
+        <h3>پروژه ۲</h3>
+        <p>سیستم مدیریت فروش بلیط سینما</p>
+      </div>
+      <div class="project">
+        <h3>پروژه ۳</h3>
+        <p>اپلیکیشن ماشین حساب پیشرفته</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- تماس با من -->
+  <section id="contact" class="contact">
+    <h2>تماس با من</h2>
+
+    <!-- شماره تلفن -->
+    <p>📞 <a href="tel:09914627750">0991-462-7750</a></p>
+
+    <!-- ایمیل -->
+    <p>✉️ <a href="mailto:sepiw8.gnf@email.com">sepiw8.gnf@email.com</a></p>
+
+    <!-- لینک‌های شبکه اجتماعی (اختیاری) -->
+    
+    <a href="https://www.instagram.com/sepiw_q" target="_blank">اینستاگرام</a>
+  </section>
+
+<!-- فوتر -->
+<footer>
+  <p> همه حقوق محفوظ است . طراحی شده توسط سپیده غضنفری</p>
+</footer>
+
+<style>
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #1a73e8;
+  color: #fff;
+  border-radius: 10px 10px 0 0;
+  font-weight: 600;
+}
+</style>
+
+
+
+
+</body>
+</html>
